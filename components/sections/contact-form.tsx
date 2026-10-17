@@ -8,11 +8,13 @@ import { site } from '@/lib/site'
 
 const fieldClass = 'mt-2 w-full rounded-xl border border-line-strong bg-surface px-4 py-3 font-normal text-ink outline-none focus:ring-2 focus:ring-brand'
 
+type Status = 'idle' | 'sending' | 'sent' | 'error'
+
 export function ContactForm() {
-  const [submitted, setSubmitted] = useState(false)
+  const [status, setStatus] = useState<Status>('idle')
   const [formError, setFormError] = useState('')
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     const form = event.currentTarget
     if (!form.checkValidity()) {
@@ -20,21 +22,44 @@ export function ContactForm() {
       form.reportValidity()
       return
     }
+
     setFormError('')
-    setSubmitted(true)
-    form.reset()
+    setStatus('sending')
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Object.fromEntries(new FormData(form))),
+      })
+      const result = await response.json().catch(() => ({}))
+
+      if (!response.ok) {
+        setFormError(result.error ?? '')
+        setStatus('error')
+        return
+      }
+
+      setStatus('sent')
+      form.reset()
+    } catch {
+      setStatus('error')
+    }
   }
 
   return (
-    <form onSubmit={handleSubmit} className="rounded-3xl bg-paper p-6 text-ink sm:p-8">
+    <form onSubmit={handleSubmit} className="relative rounded-3xl bg-paper p-6 text-ink sm:p-8">
+      {/* Piège à robots : invisible pour les visiteurs, rempli automatiquement par les bots. */}
+      <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="absolute -left-[9999px] size-px opacity-0" />
+
       <div className="grid gap-5 sm:grid-cols-2">
         <label className="text-sm font-semibold">
           Nom
-          <input name="name" required className={fieldClass} />
+          <input name="name" required maxLength={100} autoComplete="name" className={fieldClass} />
         </label>
         <label className="text-sm font-semibold">
           Email
-          <input name="email" type="email" required className={fieldClass} />
+          <input name="email" type="email" required maxLength={200} autoComplete="email" className={fieldClass} />
         </label>
       </div>
 
@@ -57,19 +82,29 @@ export function ContactForm() {
 
       <label className="mt-5 block text-sm font-semibold">
         Message
-        <textarea name="message" required rows={5} className={`${fieldClass} resize-none`} />
+        <textarea name="message" required minLength={10} maxLength={5000} rows={5} className={`${fieldClass} resize-none`} />
       </label>
 
-      {formError && <p className="mt-4 text-sm text-red-700" role="alert">{formError}</p>}
-      {submitted && (
+      {formError && status !== 'error' && <p className="mt-4 text-sm text-red-700 dark:text-red-400" role="alert">{formError}</p>}
+      {status === 'error' && (
+        <p className="mt-4 text-sm text-red-700 dark:text-red-400" role="alert">
+          {formError || 'L’envoi a échoué.'} Écrivez-moi directement à{' '}
+          <a href={`mailto:${site.email}`} className="underline">{site.email}</a> ou sur WhatsApp au {site.phone}.
+        </p>
+      )}
+      {status === 'sent' && (
         <p className="mt-4 text-sm font-semibold text-brand" role="status">
-          Merci, votre message est prêt. Écrivez-moi directement à {site.email} ou sur WhatsApp au {site.phone} pour finaliser l&apos;envoi.
+          Merci, votre message est bien envoyé ! Je vous réponds sous 48h.
         </p>
       )}
 
-      <button type="submit" className="mt-6 inline-flex items-center rounded-full bg-ink px-6 py-4 text-sm font-semibold text-paper">
+      <button
+        type="submit"
+        disabled={status === 'sending'}
+        className="mt-6 inline-flex items-center rounded-full bg-ink px-6 py-4 text-sm font-semibold text-paper transition-opacity disabled:opacity-60"
+      >
         <Send className="mr-2 size-4" />
-        Envoyer
+        {status === 'sending' ? 'Envoi en cours…' : 'Envoyer'}
       </button>
 
       <p className="mt-4 text-xs leading-relaxed text-subtle">
