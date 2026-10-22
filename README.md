@@ -7,7 +7,6 @@ Site portfolio d'un développeur full stack freelance, construit avec Next.js.
 - [Next.js](https://nextjs.org/) 16 (App Router)
 - React 19
 - Tailwind CSS 4
-- shadcn/ui
 - pnpm
 
 ## Démarrer
