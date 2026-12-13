@@ -11,7 +11,7 @@ export function SiteFooter() {
           <div>
             <Logo variant="dark" />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-white/60">
-              Développeur full stack freelance à Avignon. Des produits web solides pour les indépendants et petites entreprises.
+              Développeur full stack freelance à Avignon. Je crée des sites et des applications web pour les indépendants, les petites entreprises et les collectivités.
             </p>
             <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-2 font-mono text-xs text-white/70">
               <span className="size-2 rounded-full bg-[#a8c900] shadow-[0_0_0_4px_rgba(168,201,0,.2)]" />

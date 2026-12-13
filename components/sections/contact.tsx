@@ -9,10 +9,10 @@ export function Contact() {
         <div>
           <p className="font-mono text-xs uppercase tracking-[.2em] text-[#617500]">Un projet en tête ?</p>
           <h2 className="mt-4 max-w-xl text-5xl font-semibold leading-none tracking-[-.06em] sm:text-7xl">
-            Faisons quelque chose d&apos;utile.
+            Écrivez-moi.
           </h2>
           <p className="mt-6 max-w-lg leading-relaxed text-[#4f5d2a]">
-            Expliquez-moi votre besoin en quelques lignes. Je vous réponds personnellement avec une première piste et les prochaines étapes.
+            Quelques lignes suffisent pour commencer. Je vous réponds moi-même sous 48h, avec une première idée de ce qu’on peut faire et la suite des étapes.
           </p>
 
           <div className="mt-7 flex flex-col items-start gap-3 text-sm font-semibold">

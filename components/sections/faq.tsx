@@ -6,7 +6,7 @@ export function Faq() {
       <div className="grid gap-12 lg:grid-cols-[.7fr_1.3fr]">
         <div>
           <p className="font-mono text-xs uppercase tracking-[.2em] text-brand">FAQ</p>
-          <h2 className="mt-4 text-4xl font-semibold tracking-[-.04em] sm:text-5xl">Les questions fréquentes.</h2>
+          <h2 className="mt-4 text-4xl font-semibold tracking-[-.04em] sm:text-5xl">Vos questions, mes réponses.</h2>
         </div>
 
         <div className="divide-y divide-line border-y border-line">

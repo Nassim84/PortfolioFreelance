@@ -4,19 +4,19 @@ export const services = [
   {
     number: '01',
     title: 'Site vitrine',
-    description: 'Une présence en ligne claire, rapide et pensée pour transformer vos visiteurs en clients.',
+    description: 'Un site de quelques pages, rapide et agréable sur mobile, pour que vos clients vous trouvent sur Google et vous contactent facilement.',
     tags: ['Next.js', 'SEO local', 'Responsive'],
   },
   {
     number: '02',
     title: 'Application métier',
-    description: 'Des outils web sur mesure pour simplifier vos opérations et faire gagner du temps à vos équipes.',
+    description: 'Un outil web fait pour votre façon de travailler, quand les tableurs et les logiciels du commerce ne suffisent plus.',
     tags: ['React', 'API REST', 'Base de données'],
   },
   {
     number: '03',
     title: 'Refonte & maintenance',
-    description: 'Je reprends votre existant, corrige ce qui bloque et le fais évoluer sans repartir de zéro.',
+    description: 'Votre site est lent, daté ou plus personne ne sait le modifier ? Je reprends l’existant et je le remets d’aplomb, sans tout refaire.',
     tags: ['Audit', 'Symfony', 'ASP.NET'],
   },
 ]
@@ -34,24 +34,24 @@ export type Project = {
 export const projects: Project[] = [
   {
     title: 'Ned Driver — VTC en Provence',
-    problem: 'Un chauffeur VTC indépendant à Avignon avait besoin d’être trouvé en ligne et de recevoir ses demandes de course directement, sans passer par une plateforme.',
-    solution: 'Un site vitrine rapide et optimisé pour le référencement local, avec formulaire de demande de devis, destinations phares et avis clients.',
+    problem: 'Chauffeur VTC indépendant à Avignon, il voulait être trouvé sur Google et recevoir ses demandes de course en direct, sans passer par une plateforme.',
+    solution: 'Un site vitrine rapide, pensé pour le référencement local, avec un formulaire de devis, ses principales destinations et les avis de ses clients.',
     tags: ['Next.js', 'SEO local', 'Responsive'],
     link: 'https://ndrive.fr/',
     image: '/projects/ndrive.png',
   },
   {
     title: 'Acteurs QPV du Grand Avignon',
-    problem: 'Les professionnels qui interviennent dans les quartiers prioritaires du Grand Avignon avaient du mal à identifier les structures déjà actives auprès des habitants.',
-    solution: 'Un annuaire en ligne avec cartographie des acteurs, recherche et filtres par thématique, quartier et acteur, dans le cadre du programme Quartiers 2030.',
+    problem: 'Dans les quartiers prioritaires du Grand Avignon, les professionnels avaient du mal à savoir quelles structures intervenaient déjà auprès des habitants.',
+    solution: 'Un annuaire en ligne avec une carte des acteurs et une recherche par thématique, par quartier ou par nom. Le projet fait partie du programme Quartiers 2030.',
     tags: ['Next.js', 'Cartographie', 'Filtres'],
     link: 'https://acteurs-qpv-grandavignon.fr/',
     image: '/projects/acteurs-qpv.png',
   },
   {
     title: 'Studio web en duo',
-    problem: 'Beaucoup de commerçants, artisans et associations n’ont toujours pas de site, souvent par manque de temps ou par peur du coût.',
-    solution: 'Avec un associé, nous préparons une offre de sites simples, abordables et livrés rapidement, pensée pour ceux qui partent de zéro.',
+    problem: 'Beaucoup de commerçants, d’artisans et d’associations n’ont toujours pas de site. Souvent faute de temps, ou parce qu’ils pensent que ça coûte trop cher.',
+    solution: 'Avec un associé, on prépare une offre de sites simples, à petit prix et livrés vite, pour ceux qui partent de zéro.',
     tags: ['Next.js', 'Offre clé en main'],
     soon: true,
   },
@@ -59,20 +59,20 @@ export const projects: Project[] = [
 
 export const steps = [
   {
-    title: 'Échange et cadrage',
-    description: 'Un premier appel pour comprendre votre activité, vos objectifs et vos contraintes. On définit ensemble ce dont vous avez vraiment besoin.',
+    title: 'On en parle',
+    description: 'Un premier appel pour comprendre votre activité et ce que vous attendez. On fait le tri ensemble entre ce qui est vraiment utile et ce qui peut attendre.',
   },
   {
-    title: 'Devis clair',
-    description: 'Une proposition détaillée avec le périmètre, le prix et le planning. Pas de frais cachés : vous savez exactement ce que vous payez.',
+    title: 'Le devis',
+    description: 'Je vous envoie un devis détaillé : ce qui est compris, le prix et le planning. Vous savez ce que vous payez avant de vous engager.',
   },
   {
-    title: 'Développement avec points réguliers',
-    description: 'Je développe par étapes et vous montre l’avancement régulièrement, pour ajuster au fil de l’eau plutôt qu’à la fin.',
+    title: 'Le développement',
+    description: 'J’avance par étapes et je vous montre régulièrement où j’en suis. Si quelque chose ne vous convient pas, on le change tout de suite, pas à la fin.',
   },
   {
-    title: 'Livraison et suivi',
-    description: 'Mise en ligne, prise en main expliquée, puis période de corrections incluse. Une maintenance peut prendre le relais si besoin.',
+    title: 'La mise en ligne',
+    description: 'Je mets le site en ligne et je vous montre comment vous en servir. Les corrections sont incluses pendant un temps, puis je peux m’occuper de la maintenance.',
   },
 ]
 
@@ -80,43 +80,43 @@ export const skills = ['React', 'Next.js', 'TypeScript', 'Symfony', 'ASP.NET / C
 
 export const faqs = [
   {
-    question: 'Quels types de projets acceptez-vous ?',
-    answer: 'Sites vitrines, applications métier, refontes et maintenance, pour des indépendants, des TPE, des associations et des collectivités.',
+    question: 'Pour quels types de projets peut-on vous contacter ?',
+    answer: 'Surtout des sites vitrines, des applications métier, des refontes et de la maintenance. Je travaille avec des indépendants, des TPE, des associations et des collectivités.',
   },
   {
     question: 'Combien coûte un site vitrine ?',
-    answer: 'Comptez à partir de 1 200 € pour un site vitrine de quelques pages, adapté au mobile et optimisé pour Google. La plupart des projets se situent entre 1 200 € et 3 000 € selon le nombre de pages et les fonctionnalités (formulaire de devis, blog, multilingue…). Le devis est gratuit et sans engagement.',
+    answer: 'À partir de 1 000 € pour un site de quelques pages, adapté au mobile et optimisé pour Google. La plupart de mes projets se situent entre 1 200 € et 2 500 €, selon le nombre de pages et ce qu’on y met (formulaire de devis, blog, plusieurs langues…). Le devis est gratuit et ne vous engage à rien.',
   },
   {
     question: 'Et pour une application métier ou un outil sur mesure ?',
-    answer: 'Le prix dépend du périmètre : comptez généralement à partir de 4 000 €. Après un premier échange, je vous propose un devis au forfait détaillé, ou une facturation au temps passé (350 € par jour) pour les missions longues.',
+    answer: 'Ça dépend beaucoup de ce qu’il faut construire, mais comptez en général à partir de 3 000 €. Après un premier échange, je vous fais un devis au forfait. Pour les missions longues, je peux aussi facturer au temps passé, à 350 € la journée.',
   },
   {
     question: 'Combien de temps faut-il pour créer un site ?',
-    answer: 'En moyenne 2 à 4 semaines pour un site vitrine, et 1 à 3 mois pour une application métier. Le planning exact est fixé dans le devis, avec des points réguliers pour suivre l’avancement.',
+    answer: 'Comptez 2 à 4 semaines pour un site vitrine et 1 à 3 mois pour une application métier. Le planning précis est indiqué dans le devis, et je vous tiens au courant tout au long du projet.',
   },
   {
     question: 'Travaillez-vous uniquement à Avignon ?',
-    answer: 'Non. Je suis basé entre Avignon et Aix-en-Provence et je travaille avec des clients partout en France, à distance. Je me déplace aussi volontiers dans le Vaucluse, les Bouches-du-Rhône et le Gard (Avignon, Aix-en-Provence, Marseille, Nîmes…).',
+    answer: 'Non. Je suis entre Avignon et Aix-en-Provence, et je travaille à distance avec des clients partout en France. Je me déplace aussi volontiers dans le Vaucluse, les Bouches-du-Rhône et le Gard : Avignon, Aix-en-Provence, Marseille, Nîmes…',
   },
   {
     question: 'Mon site sera-t-il bien référencé sur Google ?',
-    answer: 'Chaque site est livré avec les bases d’un bon référencement : pages rapides, adaptées au mobile, balises optimisées, sitemap et données structurées. Pour un commerce local, je vous accompagne aussi sur votre fiche Google Business Profile.',
+    answer: 'Les bases sont comprises dans chaque site : pages rapides, affichage soigné sur mobile, balises bien remplies, sitemap et données structurées. Si vous avez un commerce local, je vous aide aussi à remplir votre fiche Google Business Profile.',
   },
   {
     question: 'Comment se passe le paiement ?',
-    answer: 'Un acompte de 30 % au démarrage, puis le solde à la livraison. Pour les projets plus longs, le paiement peut être échelonné par étapes. Il est aussi possible de passer par Malt.',
+    answer: '30 % d’acompte au démarrage, le reste à la livraison. Pour les projets plus longs, on peut payer par étapes. Vous pouvez aussi passer par Malt si vous préférez.',
   },
   {
     question: 'Que se passe-t-il après la livraison ?',
-    answer: 'Une période de corrections est incluse. Ensuite, je peux assurer la maintenance de votre site (mises à jour, sauvegardes, petites évolutions) à partir de 50 € par mois, sans engagement.',
+    answer: 'Une période de corrections est comprise. Ensuite, si vous le souhaitez, je m’occupe de la maintenance (mises à jour, sauvegardes, petites modifications) à partir de 50 € par mois, sans engagement.',
   },
   {
     question: 'Pouvez-vous reprendre un projet existant ?',
-    answer: 'Oui. Je commence par un audit rapide pour comprendre l’existant et prioriser les améliorations, que le site soit en React, Next.js, Symfony ou ASP.NET.',
+    answer: 'Oui. Je commence par regarder le code pour comprendre comment il est fait et ce qui coince, puis on décide ensemble par quoi commencer. React, Next.js, Symfony ou ASP.NET, je connais.',
   },
 ]
 
 export const projectTypes = ['Site vitrine', 'Application métier', 'Refonte ou maintenance', 'Autre besoin']
 
-export const budgets = ['Moins de 1 000 €', '1 000 € – 3 000 €', '3 000 € – 6 000 €', 'Plus de 6 000 €', 'Je ne sais pas encore']
+export const budgets = ['Moins de 1 000 €', '1 000 € – 2 000 €', '2 000 € – 3 500 €', 'Plus de 3 500 €', 'Je ne sais pas encore']

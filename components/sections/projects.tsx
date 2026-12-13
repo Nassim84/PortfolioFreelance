@@ -8,8 +8,8 @@ export function Projects() {
     <section id="realisations" className="mx-auto max-w-7xl px-6 py-24 lg:px-10">
       <SectionHeading
         eyebrow="Réalisations"
-        title="Des projets à découvrir."
-        aside="Une sélection de projets récents, du site vitrine à l’outil sur mesure pour une collectivité."
+        title="Quelques projets récents."
+        aside="Du site vitrine pour un chauffeur VTC à l’annuaire en ligne pour une collectivité."
       />
 
       <div className="grid gap-5 md:grid-cols-3">

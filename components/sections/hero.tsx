@@ -11,11 +11,11 @@ export function Hero() {
         </div>
 
         <h1 className="max-w-3xl text-5xl font-semibold leading-[.98] tracking-[-0.06em] sm:text-7xl lg:text-[clamp(4.5rem,7.6vw,7.5rem)]">
-          Des produits web <span className="text-brand">solides</span>, pas juste du code.
+          Développeur web freelance <span className="text-brand">à Avignon</span>.
         </h1>
 
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-mute">
-          Je suis Nassim, développeur full stack à Avignon. J’aide les indépendants et petites entreprises à transformer une idée ou un problème en outil web simple, rapide et utile.
+          Je suis Nassim, développeur full stack. Je crée des sites vitrines et des applications web sur mesure pour les indépendants, les petites entreprises et les collectivités, entre Avignon et Aix-en-Provence. Vous m’expliquez votre besoin, je vous propose quelque chose de simple qui fonctionne.
         </p>
 
         <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -55,16 +55,16 @@ function CodeCard() {
           <span className="pl-5 text-[#d9a7ff]">name:</span> <span className="text-[#d7f36b]">&quot;Nassim&quot;</span>,<br />
           <span className="pl-5 text-[#d9a7ff]">role:</span> <span className="text-[#d7f36b]">&quot;Full Stack Dev&quot;</span>,<br />
           <span className="pl-5 text-[#d9a7ff]">location:</span> <span className="text-[#d7f36b]">&quot;Avignon, FR&quot;</span>,<br />
-          <span className="pl-5 text-[#d9a7ff]">focus:</span> [<br />
-          <span className="pl-10 text-[#f2c879]">&quot;clarity&quot;</span>, <span className="text-[#f2c879]">&quot;performance&quot;</span>, <span className="text-[#f2c879]">&quot;impact&quot;</span><br />
+          <span className="pl-5 text-[#d9a7ff]">stack:</span> [<br />
+          <span className="pl-10 text-[#f2c879]">&quot;Next.js&quot;</span>, <span className="text-[#f2c879]">&quot;Symfony&quot;</span>, <span className="text-[#f2c879]">&quot;.NET&quot;</span><br />
           <span className="pl-5">]</span><br />
           {' }'}
         </div>
 
         <div className="absolute bottom-8 left-8 right-8 flex items-end justify-between sm:bottom-10 sm:left-10 sm:right-10">
           <div>
-            <p className="font-mono text-xs uppercase tracking-[.2em] text-[#d7f36b]">Build with purpose</p>
-            <p className="mt-2 text-2xl font-medium tracking-tight">Votre prochain projet<br />commence ici.</p>
+            <p className="font-mono text-xs uppercase tracking-[.2em] text-[#d7f36b]">Freelance · Avignon</p>
+            <p className="mt-2 text-2xl font-medium tracking-tight">Un projet en tête ?<br />Parlons-en.</p>
           </div>
           <Code2 className="size-10 text-[#d7f36b]" strokeWidth={1} />
         </div>

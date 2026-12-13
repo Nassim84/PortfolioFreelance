@@ -7,9 +7,9 @@ export function Services() {
     <section id="services" className="border-y border-line bg-surface/55">
       <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10">
         <SectionHeading
-          eyebrow="Ce que je peux faire"
-          title="Un renfort technique, sans le jargon."
-          aside="Une collaboration directe, des choix expliqués et une attention particulière aux détails qui font la différence."
+          eyebrow="Services"
+          title="Ce que je peux faire pour vous."
+          aside="Vous travaillez directement avec moi, sans intermédiaire. Et je vous explique mes choix avec des mots simples."
         />
 
         <div className="grid gap-4 md:grid-cols-3">

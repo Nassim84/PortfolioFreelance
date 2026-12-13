@@ -4,7 +4,7 @@ export const site = {
   name: 'Nassim Belalia',
   businessName: 'NB FullStack',
   title: 'Nassim Belalia — Développeur Full Stack freelance à Avignon',
-  description: 'Développeur full stack freelance à Avignon (Vaucluse) : création de sites vitrines, applications web sur mesure, refonte et maintenance pour indépendants, TPE et collectivités. Devis gratuit.',
+  description: 'Développeur full stack freelance à Avignon, je crée des sites vitrines et des applications web sur mesure pour les indépendants, les TPE et les collectivités. Devis gratuit.',
   malt: 'https://www.malt.fr/profile/nassimbelalia',
   linkedin: 'https://www.linkedin.com/in/nassim-belalia/',
   email: 'contact@nbfullstack.fr',

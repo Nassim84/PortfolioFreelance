@@ -7,8 +7,8 @@ export function Method() {
       <div className="mx-auto max-w-7xl px-6 py-24 lg:px-10">
         <SectionHeading
           eyebrow="Méthode de travail"
-          title="Simple, lisible, efficace."
-          aside="Pas d'effet tunnel : vous savez à chaque étape où en est votre projet, ce qui a été fait et ce qui arrive ensuite."
+          title="Comment ça se passe."
+          aside="Vous savez toujours où en est votre projet : ce qui est fait, ce qui reste, et quand ce sera prêt."
         />
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
